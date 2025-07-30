@@ -1,0 +1,1 @@
+ParametricPlot3D[{Sin[t], Cos[t], Sin[t]*Cos[t]}, {t, 0, 2*Pi}]
